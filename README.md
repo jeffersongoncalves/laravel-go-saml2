@@ -2,6 +2,10 @@
 
 # Laravel Go SAML2
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-saml2?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-saml2/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-saml2/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-saml2/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-saml2?style=flat-square)](LICENSE.md)
+
 Multi-tenant SAML 2.0 Service Provider for [Laravel for Go](https://go.laravel.com): one SP, many Identity Providers (Okta, Entra ID, Google Workspace, ADFS, Keycloak...), each reached by its key in the URL.
 
 Go port of [jeffersongoncalves/laravel-saml2](https://github.com/jeffersongoncalves/laravel-saml2). It builds on [crewjam/saml](https://github.com/crewjam/saml), which does all the XML signature verification, canonicalization, decryption and assertion checks. This package never parses or verifies SAML XML itself.
