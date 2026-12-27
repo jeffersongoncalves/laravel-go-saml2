@@ -6,7 +6,7 @@ require (
 	github.com/beevik/etree v1.8.1
 	github.com/crewjam/saml v0.6.3
 	github.com/russellhaering/goxmldsig v1.6.1
-	go.laravel.com v0.2.0
+	go.laravel.com v0.3.0
 )
 
 require (
